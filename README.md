@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Plutonomic/VaultReleases/main/logo.png" width="96" alt="TGVault logo">
+  <img src="https://raw.githubusercontent.com/Plutonomic/VaultReleases/main/logo.png" alt="TGVault logo">
 </p>
 
 <h1 align="center">TGVault</h1>
